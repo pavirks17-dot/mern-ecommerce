@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: blanchedalmond;
+    color: black;
+    height: 125px;
+    margin: 2px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+
+.header button {
+    width: 100px;
+    height: 40px;
+    background-color: rgb(56, 111, 214);
+    color: white;
+    font-style: italic;
+    border: 2px solid black;
+}
+
+#login {
+    width: 100px;
+    height: 40px;
+    background-color: rgb(56, 111, 214);
+    color: white;
+    font-style: italic;
+    border: 2px solid black;
+}
+
+#search {
+    width: 200px;
+    height: 40px;
+    margin: 0;
+}
